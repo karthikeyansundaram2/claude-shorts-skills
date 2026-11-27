@@ -20,6 +20,10 @@ Proven on **The Bridge That Fell for a Song**, a 67 s short about the 1831 Broug
 | `references/reports/` | Seven measured reports: motion, depth, textures, characters, lighting, outlines, grade |
 
 ## Install
+
+### macOS / Linux notes
+- Ensure you have Node.js, Python 3, and ffmpeg installed via your package manager (e.g., `brew install node python ffmpeg` on macOS or `sudo apt-get install nodejs python3 ffmpeg` on Linux).
+- The remaining steps work unchanged on these platforms.
 1. Copy this folder to `~/.claude/skills/cartoon-3d-short/` (clone it there, or download the ZIP).
 2. You need [Remotion](https://www.remotion.dev/) with `@remotion/three`, plus Node, Python 3 and ffmpeg.
 3. In Claude Code, say: *"Use the cartoon short skill and make a short about …"*.
